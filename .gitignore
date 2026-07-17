@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sorties de calcul (netCDF, résultats) — ne pas versionner
+*.nc
+*.nc4
+logs/
+*.out
+*.err
+
+# Environnements
+.venv/
+venv/
+*.egg-info/
+
+# Fichiers temporaires SLURM générés dynamiquement
+/tmp/sbatch_*.sh
+
+# Éditeurs / OS
+.DS_Store
+*.swp
+.vscode/
